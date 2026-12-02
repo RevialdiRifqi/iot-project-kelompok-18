@@ -1,0 +1,16 @@
+* [33m01086c1[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mfeat/lab02-i2c-oled[m[33m)[m feat(lab02): bus I2C bersama BMP180 dan OLED, FreeRTOS dual-core, siklus deep sleep
+[31m|[m * [33m6d9b253[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m Merge pull request #5 from RevialdiRifqi/feat/lab02-i2c-oled
+[31m|[m[31m/[m[33m|[m 
+[31m|[m * [33m696838d[m[33m ([m[1;31morigin/feat/lab02-i2c-oled[m[33m)[m feat(lab02): bus I2C bersama BMP180 dan OLED, FreeRTOS dual-core, siklus deep sleep
+[31m|[m[31m/[m  
+* [33m96e310e[m[33m ([m[1;32mmain[m[33m)[m Add lab01 folder
+* [33m7cf7a67[m Update README.md
+[33m|[m * [33m8ffbf59[m[33m ([m[1;32mfeat/firmware-sensor-init[m[33m)[m feat(lab01): rangkaian sensor-aktuator, histeresis relai, PWM kipas, dry-run safety cut-off
+[33m|[m[33m/[m  
+*   [33m0841fcf[m Merge pull request #3 from RevialdiRifqi/feat/cleanbin-firmware
+[35m|[m[36m\[m  
+[35m|[m * [33m8705996[m[33m ([m[1;31morigin/feat/cleanbin-firmware[m[33m, [m[1;32mfeat/cleanbin-firmware[m[33m)[m feat(firmware): prototipe CleanBin di firmware/cleanbin - sensor ultrasonik, servo, LED dan buzzer, MQTT
+[35m|[m * [33m34ed716[m chore: abaikan secrets.h agar token tidak ter-commit
+[35m|[m[35m/[m  
+*   [33m3f9d628[m Merge pull request #2 from RevialdiRifqi/feat/firmware-sensor-init
+[1;31m|[m[1;32m\[m  
